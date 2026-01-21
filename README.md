@@ -21,5 +21,5 @@ mathematical concepts and software engineering.
 - Others: RESTful APIs, Git/GitHub  
 
 ### 📫 Get in touch
-- GitHub: [your-github-link]
-- Email: your-email@example.com
+- GitHub: (https://github.com/MinoYahuraV2)
+- Email: tanapat.khrt@gmail.com
