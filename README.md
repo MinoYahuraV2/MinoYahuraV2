@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi 👋, I'm Tanapat Khatrattana
 
-<!--
-**MinoYahuraV2/MinoYahuraV2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering & Artificial Intelligence student  
+💻 Full-stack Web Developer  
+📊 Interested in Algorithms, Adaptive Systems, and System Design  
 
-Here are some ideas to get you started:
+I enjoy building practical web applications and real-world systems,  
+from full-stack web platforms to intelligent systems that combine  
+mathematical concepts and software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm working on
+- Web applications using modern technologies  
+- Intelligent Adaptive Examination Systems  
+- Improving problem-solving and algorithmic thinking  
+
+### 🛠️ Tech Stack
+- Frontend: React, Next.js  
+- Backend: Node.js, NestJS, PHP  
+- Database: PostgreSQL, MySQL  
+- ORM & Tools: Prisma, Docker, Nginx  
+- Others: RESTful APIs, Git/GitHub  
+
+### 📫 Get in touch
+- GitHub: [your-github-link]
+- Email: your-email@example.com
