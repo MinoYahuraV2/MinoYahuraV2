@@ -111,6 +111,8 @@
 <a href="https://github.com/MinoYahruaV2">
    <img align="center" src="https://github-readme-stats.vercel.app/api?username=MinoYahuraV2&show_icons=true&line_height=30&rank_icon=github&show=discussions_answered&theme=algolia" alt="Walid's github stats"/>
 </a>
+
+<p align="center">
 <a href="https://github.com/MinoYahuraV2">
   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MinoYahuraV2&langs_count=8&layout=compact&theme=dark" />
 </a>
@@ -120,3 +122,5 @@
 <a href="https://github.com/walidbosso">
 <img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2px"/>
 </a>
+
+ <p align = "center" > </p>
