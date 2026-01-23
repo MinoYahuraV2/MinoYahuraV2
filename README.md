@@ -1,7 +1,7 @@
 # Hi 👋, I'm Tanapat Khatrattana
 
 🎓 Computer Engineering & Artificial Intelligence student  
-💻 Full-stack Web Developer  
+💻 Software Engineering & Web Developer  
 📊 Interested in Algorithms, Adaptive Systems, and System Design  
 
 I enjoy building practical web applications and real-world systems,  
