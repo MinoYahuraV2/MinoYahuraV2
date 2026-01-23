@@ -2,7 +2,9 @@
 
 <h1 align = center>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hi,+I'm+Tanapat+Kharattana" alt="Typing SVG" /></a>
+  
 </h1>
+
 
 <p align = center>
 🎓 Computer Engineering & Artificial Intelligence student  
@@ -34,7 +36,7 @@
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 <br><br>
 
-👨‍🎓 My name is Tanapat Khatrattana
+👨‍🎓 My name is Tanapat Khatrattana, a Computer Engineering student
 
 💻 I’ve been learning programming for 3+ years
 
@@ -50,7 +52,9 @@
 
 👨‍💻 Here you’ll find my projects and experiments
 
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"/>
+<a href="https://github.com/walidbosso">
+<img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2px"/>
+</a>
 
 
 # <h3 align="left">Languages and Tools:</h3>
@@ -93,3 +97,27 @@
 
 <br/>
 
+<a href="https://github.com/walidbosso">
+<img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2px"/>
+</a>
+<h3 align="center">
+ <a href="https://github.com/walidbosso">
+<img src="https://img1.picmix.com/output/stamp/original/9/8/7/3/473789_94059.gif" width="22" height="22" align="left" /> 
+    </a> <a href="https://github.com/walidbosso">
+  <img src="https://img1.picmix.com/output/stamp/original/9/8/7/3/473789_94059.gif" width="22" height="22" align="right" />
+   </a> 【﻿Ｓｔａｔｓ】 
+</h3>
+
+<p align="center">
+<a href="https://github.com/MinoYahruaV2">
+   <img align="center" src="https://github-readme-stats.vercel.app/api?username=MinoYahuraV2&show_icons=true&line_height=30&rank_icon=github&show=discussions_answered&theme=algolia" alt="Walid's github stats"/>
+</a>
+<a href="https://github.com/MinoYahuraV2">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MinoYahuraV2&langs_count=8&layout=compact&theme=dark" />
+</a>
+
+<br/>
+
+<a href="https://github.com/walidbosso">
+<img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2px"/>
+</a>
