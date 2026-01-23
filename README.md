@@ -1,25 +1,95 @@
-# Hi 👋, I'm Tanapat Khatrattana
+<img align="left" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="21%" style="display:inline;"><img align="right" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="21%" style="display:inline;">
 
+<h1 align = center>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hi,+I'm+Tanapat+Kharattana" alt="Typing SVG" /></a>
+</h1>
+
+<p align = center>
 🎓 Computer Engineering & Artificial Intelligence student  
-💻 Software Engineering & Web Developer  
-📊 Interested in Algorithms, Adaptive Systems, and System Design  
+</p>
+<p align = center>💻 Software Engineering & Web Developer  </p>
+<p align = center>📊 Interested in Algorithms, Adaptive Systems, and System Design  </p>
+<p align = center>I enjoy building practical web applications and real-world systems, </p>  
+<p align = center>from full-stack web platforms to intelligent systems that combine  </p>
+<p align = center>mathematical concepts and software engineering.</p>
 
-I enjoy building practical web applications and real-world systems,  
-from full-stack web platforms to intelligent systems that combine  
-mathematical concepts and software engineering.
 
-### 🚀 What I'm working on
-- Web applications using modern technologies  
-- Intelligent Adaptive Examination Systems  
-- Improving problem-solving and algorithmic thinking  
+<div align="center">
+  <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon"width="50" height="50" />
+  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="50" height="50" />
+ <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="50" height="50" />
+</div>
 
-### 🛠️ Tech Stack
-- Frontend: React, Next.js  
-- Backend: Node.js, NestJS, PHP  
-- Database: PostgreSQL, MySQL  
-- ORM & Tools: Prisma, Docker, Nginx  
-- Others: RESTful APIs, Git/GitHub  
+<br>
 
-### 📫 Get in touch
-- GitHub: (https://github.com/MinoYahuraV2)
-- Email: tanapat.khrt@gmail.com
+<div align="center">
+  <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="icon" width="50" height="50" />
+</div>
+
+<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+<br><br>
+
+👨‍🎓 My name is Tanapat Khatrattana
+
+💻 I’ve been learning programming for 3+ years
+
+🌐 I’m interested in Full-stack Development
+
+❤️ I really enjoy working with JavaScript
+
+⚛️ My favorite technologies are React, Next.js, and Node.js
+
+🚀 I’m always eager to learn new tools and improve my skills
+
+📫 How to reach me: tanapat.khrt@gmail.com
+
+👨‍💻 Here you’ll find my projects and experiments
+
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"/>
+
+
+# <h3 align="left">Languages and Tools:</h3>
+> Tools and technologies that I have worked with and am interested in
+
+- Backend
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,nestjs" />
+  </a>
+</p>
+
+- Frontend
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind" />
+  </a>
+</p>
+
+- Database
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=mysql,postgresql" />
+  </a>
+</p>
+
+- Cloud Servers
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=firebase,cloudflare" />
+  </a>
+</p>
+
+- Tools
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,docker,figma,idea,vscode,postman,linux" />
+  </a>
+</p>
+
+<br/>
+
