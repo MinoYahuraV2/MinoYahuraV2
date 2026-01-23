@@ -55,10 +55,14 @@
 <img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2px"/>
 </a>
 
-# <h3 align="left">★ Certificate</h3>
+# <h3 align="center">★ Certificate</h3>
+<p align = "center">
+<details open align = "center">
+  <p align = "center">
 <a href="assets/google-ai-essentials.png">
  <img width="200" src="assets/54869ab6-74ad-408c-8ddd-870ae2283b59.jpeg">
 </a>
+</details>
 
 
 
