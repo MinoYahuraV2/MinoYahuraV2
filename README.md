@@ -62,6 +62,9 @@
 <a href="assets/google-ai-essentials.png">
  <img width="200" src="assets/54869ab6-74ad-408c-8ddd-870ae2283b59.jpeg">
 </a>
+    <a href="assets/google-ai-essentials.png">
+ <img width="200" src="assets/98c18788-a4b5-4c38-bace-673bf9b01a53.jpeg">
+</a>
 </details>
 
 
