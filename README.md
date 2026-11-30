@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00C6FF&height=220&section=header&text=Tanapat%20Kharattana&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Computer%20Engineering%20%26%20AI%20Student%20%E2%80%A2%20Full-stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00C6FF&height=200&section=header&text=Tanapat%20Khatrattana&fontSize=48&fontColor=ffffff&fontAlignY=40" width="100%" />
 </p>
 
 <p align="center">
@@ -98,22 +98,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/MinoYahuraV2">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=MinoYahuraV2&show_icons=true&rank_icon=github&theme=radical&hide_border=true&bg_color=0D1117&title_color=E100FF&icon_color=00C6FF" />
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MinoYahuraV2&langs_count=8&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=E100FF" />
-  </a>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=MinoYahuraV2&show_icons=true&rank_icon=github&theme=radical&hide_border=true&bg_color=0D1117&title_color=E100FF&icon_color=00C6FF" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MinoYahuraV2&langs_count=8&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=E100FF" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=MinoYahuraV2&theme=radical&hide_border=true&background=0D1117&ring=E100FF&fire=FF6B6B&currStreakLabel=00C6FF" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MinoYahuraV2&theme=react-dark&hide_border=true&bg_color=0D1117&color=E100FF&line=00C6FF&point=FFFFFF&area=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MinoYahuraV2&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1" />
 </p>
 
 <!-- ===================== SNAKE ===================== -->
